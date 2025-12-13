@@ -1,0 +1,20 @@
+{
+  "name": "EduEqual - One Nation, One Smart Classroom",
+  "short_name": "EduEqual",
+  "description": "Educational platform with AI chat, quizzes, and peer learning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafbff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "en",
+  "dir": "ltr"
+}
