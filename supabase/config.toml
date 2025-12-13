@@ -1,0 +1,7 @@
+project_id = "qjjjedcghlygnivygkud"
+
+[functions.ai-chat]
+# JWT verification enabled for security
+
+[functions.calculate-fraud-score]
+# JWT verification enabled for security
